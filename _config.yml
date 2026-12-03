@@ -1,6 +1,6 @@
 title: "Wanli (Michael) Qian"
 author: "Wanli (Michael) Qian"
-description: "Ph.D. student at USC building systems that let people and robots capture, generate, and feel touch."
+description: "Ph.D. student at USC working on physical AI: systems that let robots and people capture, generate, and feel touch."
 url: "https://silverwings-zero.github.io"
 permalink: /:title/
 lang: "en"
@@ -11,7 +11,7 @@ date_format: "%B %d, %Y"
 
 profile:
   greeting_name: "Michael"
-  headline: "I make touch programmable, for people and for robots."
+  headline: "I build physical AI."
   status: "Seeking a Summer 2027 research internship"
   photo: "/img/profile-image.jpg"
   photo_alt: "Portrait of Wanli (Michael) Qian in front of a graffiti wall"
